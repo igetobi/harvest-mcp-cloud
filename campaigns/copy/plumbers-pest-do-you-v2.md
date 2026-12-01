@@ -1,77 +1,170 @@
-# New copy: Plumbers and Pest Control
+# Plumbers and Pest Control - "Do You" copy
 
-Modelled on the Electrical Contractors "Do You" campaign, with one framing fix
-the reply data argues for. Drafted 30 Nov 2026, for Izzy's review.
+Direct clones of the Electrical Contractors - Do You campaign. Same four steps,
+same delays (2 / 3 / 4 / 1 days), same sentences. Only the trade words change.
 
-## What the numbers say
+## Side by side, step 1
 
-Reply rate is unique human replies over new leads contacted.
+| | Subject | Body |
+|---|---|---|
+| **Electrical** (live) | do you do EV chargers & generators? | Do you install residential EV chargers & whole-house generators in {{location}}? |
+| **Plumbers** (already matches) | do you do sewer line & water main replacements? | Do you do sewer line & water main replacements in {{location}}? |
+| **Pest Control** (new) | do you do termite & bed bug treatments? | Do you do residential termite treatments & bed bug heat treatments in {{location}}? |
 
-| Campaign | Format | Contacted | Replies | Reply rate | Opportunities |
-|---|---|---|---|---|---|
-| Electrical Contractors - Do You | short | 1,843 | 58 | **3.1%** | 39 ($39k) |
-| Plumbers - Do You | short | 210 | 8 | **3.8%** | 2 ($2k) |
-| Electrical Contractors (old) | long | 447 | 8 | 1.8% | 0 |
-| Plumbers (old) | long | 1,184 | 15 | 1.3% | 1 ($1k) |
-| Pest Control | long | 360 | 4 | **1.1%** | 0 |
+---
 
-Two things follow.
+# PEST CONTROL - Do You
 
-**The short "Do You" opener roughly doubles to triples reply rate.** Electrical
-went 1.8% to 3.1% on the same audience. Plumbers went 1.3% to 3.8%. That is the
-single clearest result in the account and it should carry over to pest control.
+Replaces the current "old pest control customers" copy.
 
-**Pest Control is the worst performer and is worse than the number looks.** All
-4 of its replies are logged by Instantly as automatic, meaning out-of-office and
-auto-responders. Zero human beings have replied to 444 emails. It is the only
-campaign still running the long reactivation copy.
+### Step 1 - delay 2 days - subject: `do you do termite & bed bug treatments?`
 
-## The framing problem
+```
+Do you do residential termite treatments & bed bug heat treatments in {{location}}?
 
-The short opener works because it is easy to answer. But the replies show people
-are answering a different question than the one we mean.
+{{sendingAccountFirstName}}
+```
 
-From the Electrical campaign:
+### Step 2 - delay 3 days - no subject
 
-- "To help us provide an accurate estimate, could you please share a few
-  details? What is the installation address? What is the square footage of your
-  home? How many people reside there? What type of electric vehicle do you
-  drive?"
-- "Yes, please call our main line to schedule a free estimate."
-- "I have copied our Service Team on this reply... they will be happy to discuss
-  what you have in mind for your EV Charger and Generator."
+```
+Hi {{firstName}},
 
-From the Plumbers campaign, Brandon Walker, COO at Zebrix Group:
+Not sure if I am contacting the right person. Let me know. Thank you!
 
-- "Before we talk, could you clarify what you mean by 'sewer and water main'?
-  Are you talking about commercial, residential, municipality, etc."
+{{sendingAccountFirstName}}
+```
 
-And Ashley's reply to him begins: "I apologize if this email came across
-confusing."
+### Step 3 - delay 4 days - no subject
 
-A meaningful share of our replies are contractors who think a homeowner is
-asking them for a quote. They answer as a vendor, we then reveal at step 3 that
-we are an agency, and the exchange starts from a false footing. That is reply
-volume we are not converting, and it reads as bait and switch.
+```
+{{firstName}},
 
-**The fix already exists in Ashley's own manual replies.** This is the line she
-has to type out by hand every time:
+We specialize in generating high-ticket appointments for pest control companies on a performance basis (we only get paid when you close the job).
 
-> "We are looking for a reputable plumbing contractor in your area who can take
-> sewer line and water main replacement leads. We work exclusively with one
-> company per service area and are not an aggregator."
+If you are able to take on an additional 10-15 jobs per month, would you be against a 10 minute conversation to see if we would be a good fit?
 
-That is the strongest copy in the whole account and it appears nowhere in the
-sequence. The change below is to put the direction of the offer into the first
-line, keep the brevity that makes it work, and move "one company per area, not
-an aggregator" from manual reply into step 3.
+{{sendingAccountFirstName}} from Black Swan Media
+```
 
-## Plumbers - Do You v2
+### Step 4 - delay 1 day - no subject
 
-Settings unchanged: 4 steps, delays 2 / 3 / 4 / 1 days, first email text only,
-stop on reply, link and open tracking off.
+```
+{{firstName}},
 
-**Step 1** - subject: `sewer line & water main leads in {{location}}`
+Please let me know your thoughts on my previous message or if I should reach back next quarter?
+
+Thanks,
+
+{{sendingAccountFirstName}} from Black Swan Media
+```
+
+---
+
+# PLUMBERS - Do You
+
+The existing Plumbers - Do You campaign is already a clone of electrical. Only
+two words differ from the electrical wording in step 3, shown below. Leave it as
+it is, or make these two edits so the two campaigns read identically.
+
+### Step 1 - delay 2 days - subject: `do you do sewer line & water main replacements?`
+
+```
+Do you do sewer line & water main replacements in {{location}}?
+
+{{sendingAccountFirstName}}
+```
+
+### Step 2 - delay 3 days - no subject
+
+```
+Hi {{firstName}},
+
+Not sure if I am contacting the right person. Let me know. Thank you!
+
+{{sendingAccountFirstName}}
+```
+
+### Step 3 - delay 4 days - no subject
+
+```
+{{firstName}},
+
+We specialize in generating high-ticket appointments for plumbers and MEP contractors on a performance basis (we only get paid when you close the job).
+
+If you are able to take on an additional 7-15 jobs per month, would you be against a 10 minute conversation to see if we would be a good fit?
+
+{{sendingAccountFirstName}} from Black Swan Media
+```
+
+Two changes from what is in Instantly now:
+- "we only make money if you do" becomes "we only get paid when you close the job"
+- "a 10 minute conversation" was already correct
+
+### Step 4 - delay 1 day - no subject
+
+```
+{{firstName}},
+
+Please let me know your thoughts on my previous message or if I should reach back next quarter?
+
+Thanks,
+
+{{sendingAccountFirstName}} from Black Swan Media
+```
+
+---
+
+## Campaign settings to match electrical
+
+| Setting | Value |
+|---|---|
+| Steps / delays | 4 steps, 2 / 3 / 4 / 1 days |
+| First email text only | on |
+| Stop on reply | on |
+| Open tracking | off |
+| Link tracking | off |
+| Email gap | 9 |
+| Random wait max | 5 |
+| Match lead ESP | on |
+| Auto variant select | reply rate |
+| Daily limit | mailbox count x 15 |
+
+Pest Control already matches all of these. The one difference worth changing is
+`stop_for_company`, which is off on both plumbers and pest - 509 of the 1,129
+pest leads are second or third contacts at the same company, so two people at
+one firm can receive the same sequence.
+
+## Why this is the right model
+
+Unique human reply rate, over new leads contacted:
+
+| Campaign | Format | Contacted | Reply rate | Opportunities |
+|---|---|---|---|---|
+| Electrical - Do You | short | 1,843 | 3.1% | 39 ($39k) |
+| Plumbers - Do You | short | 210 | 3.8% | 2 ($2k) |
+| Electrical (old) | long | 447 | 1.8% | 0 |
+| Plumbers (old) | long | 1,184 | 1.3% | 1 ($1k) |
+| Pest Control (current) | long | 360 | 1.1% | 0 |
+
+Pest Control's four replies are all logged by Instantly as automatic, so no
+human has replied in 444 sends. It is the only campaign still on long copy.
+
+## Separate note, not built into the copy above
+
+Reading the replies, a share of responders think a homeowner is asking them for
+a quote - one asked for the installation address and home square footage,
+another said to call the main line for a free estimate, and a plumbing COO asked
+whether we meant commercial, residential or municipality. Ashley's reply to him
+opens "I apologize if this email came across confusing."
+
+Her manual replies contain the line that answers it: "we are looking for a
+reputable contractor in your area who can take these leads. We work exclusively
+with one company per service area and are not an aggregator."
+
+That is a change to the proven copy, so it belongs in an A/B test rather than in
+the clone. Suggest running it as a step 1 B variant once the clones have a
+baseline:
 
 ```
 Do you take on sewer line & water main replacement leads in {{location}}?
@@ -79,150 +172,5 @@ Do you take on sewer line & water main replacement leads in {{location}}?
 {{sendingAccountFirstName}}
 ```
 
-**Step 2** (no subject, threads)
-
-```
-Hi {{firstName}},
-
-Not sure I am contacting the right person. We have homeowner requests for sewer
-and water main work in {{location}} and are looking for one plumbing company to
-send them to.
-
-Let me know. Thank you!
-
-{{sendingAccountFirstName}}
-```
-
-**Step 3** (no subject, threads)
-
-```
-{{firstName}},
-
-To be clear about what this is: we generate sewer line and water main
-replacement jobs for plumbers on a performance basis. You only pay when you
-close the job.
-
-We work with one company per service area and we are not an aggregator. The same
-lead does not go to three of your competitors.
-
-If you could take an additional 7-15 jobs a month, would you be against a 10
-minute call?
-
-{{sendingAccountFirstName}} from Black Swan Media
-```
-
-**Step 4** (no subject, threads) - unchanged from the current sequence
-
-```
-{{firstName}},
-
-Please let me know your thoughts on my previous message or if I should reach
-back next quarter?
-
-Thanks,
-
-{{sendingAccountFirstName}} from Black Swan Media
-```
-
-## Pest Control - Do You v1
-
-This replaces the "old pest control customers" reactivation copy entirely.
-
-Two reasons for the change of angle. First, the long format has produced no
-human replies in 444 sends. Second, the reactivation offer asks the owner to
-hand over their customer list before they know who we are, which is a much
-bigger first ask than "do you take this kind of job."
-
-High-ticket pest work is termite and bed bug, so that is the hook rather than
-general pest control.
-
-**Step 1** - subject: `termite & bed bug jobs in {{location}}`
-
-```
-Do you take on termite treatment & bed bug heat treatment leads in {{location}}?
-
-{{sendingAccountFirstName}}
-```
-
-**Step 2** (no subject, threads)
-
-```
-Hi {{firstName}},
-
-Not sure I am contacting the right person. We have homeowner requests for
-termite and bed bug work in {{location}} and are looking for one pest control
-company to send them to.
-
-Let me know. Thank you!
-
-{{sendingAccountFirstName}}
-```
-
-**Step 3** (no subject, threads)
-
-```
-{{firstName}},
-
-To be clear about what this is: we generate termite and bed bug treatment jobs
-for pest control companies on a performance basis. You only pay when the job
-closes.
-
-We work with one company per service area and we are not an aggregator. The same
-lead does not go to three of your competitors.
-
-If you could take an additional 10-15 jobs a month, would you be against a 10
-minute call?
-
-{{sendingAccountFirstName}} from Black Swan Media
-```
-
-**Step 4** (no subject, threads)
-
-```
-{{firstName}},
-
-Please let me know your thoughts on my previous message or if I should reach
-back next quarter?
-
-Thanks,
-
-{{sendingAccountFirstName}} from Black Swan Media
-```
-
-## If we want to keep the reactivation angle for pest
-
-It is a genuinely different offer and worth its own test rather than being mixed
-into this one. Suggest running it as a step 1 B variant once the new sequence
-has a baseline, so the two are measured against the same list:
-
-```
-Subject: past customers who have not rebooked
-
-{{firstName}}, do you have a list of past pest control customers who have not
-booked again this year?
-
-{{sendingAccountFirstName}}
-```
-
-Same short shape, same low ask, but it keeps the reactivation idea on the table.
-
-## Before either goes live
-
-- **`stop_for_company` is off on both campaigns.** 509 of the 1,129 pest leads
-  are second or third contacts at the same company, so two people at one firm
-  can get the same sequence. Turn it on.
-- **360 pest leads have already had the old copy.** Decide whether they get the
-  new sequence as well or are excluded; re-sending a different pitch to the same
-  person is worth a deliberate choice.
-- **4 pest leads are bouncing**: two at topturf.net, plus mantispm.com and
-  bowmantermite.com. Remove before resuming.
-- **The 8 pest leads that already replied** are the warmest contacts in the
-  account and should be worked by hand, not by sequence.
-- `{{location}}` is populated on all 1,129 pest leads, so the merge tag is safe.
-
-## A note on provenance
-
-I could not find Izzy's comment about the framing in the 25 Nov transcript. What
-that call does contain is the commitment to send pest control and plumbers copy
-over for review. The framing argument above comes from the Instantly reply data
-rather than from the recording, and it happens to point the same way.
+One word different - "leads" - and Instantly's auto variant select will decide
+on reply rate.
