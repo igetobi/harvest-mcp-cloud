@@ -1,0 +1,51 @@
+n,company,domain,my bucket (first pass),my reason,what the website says,main business,evidence
+1,Budget Dry Waterproofing,budgetdry.com,REMOVE,Different trade: roofing/waterproof,OTHER TRADE,no,Basement waterproofing and foundation repair
+2,Austin Cox Home Services,austincoxhomeservices.com,REVIEW,"Trade in description only, no plumbing/HVAC industry code",UNREACHABLE,unclear,DNS lookup failed
+3,Wallace P. Johnson Plumbing & Heating,johnsonplumbing.com,KEEP,Name states plumbing/HVAC,PLUMBER,yes,"Commercial plumbing subcontractor, new construction and tenant improvements"
+4,Muotka Mechanical,muotkamechanical.com,KEEP,"Mechanical contractor, confirmed by code or description",HVAC,yes,"Residential heating contractor, Anchorage"
+5,Mechanical Sales Midwest,mechsalesmidwest.com,REMOVE,"Engineering / consulting firm, not a contractor",SUPPLIER,yes,"HVAC equipment manufacturers rep, KS/MO/OK/AR"
+6,Integrity Heating & Air,integrityairde.com,KEEP,Name states plumbing/HVAC,UNREACHABLE,unclear,Bot-verification page only
+7,Sila Law Firm,sila-law.com,REMOVE,No plumbing/HVAC signal anywhere,UNREACHABLE,unclear,Bot-check page only; domain suggests law firm
+8,CS Group,csgcos.com,KEEP,Plumbing/HVAC code + description,MECHANICAL,yes,"CS Group commercial HVAC/refrigeration service, CO/AZ"
+9,Hodges Heating and Air Conditioning,hodgesheatingandair.com,KEEP,Name states plumbing/HVAC,UNREACHABLE,unclear,HTTP 503 twice
+10,Yoor Air,yoorair.com,KEEP,"Name suggests HVAC/plumbing, confirmed by code or description",SUPPLIER,yes,Online retailer/maker of HVAC air filters
+11,Oversight Continuous Commissioning,oc-cx.com,REVIEW,"Trade in description only, weak context",ENGINEERING,no,Building data analytics; HVAC controls data is one of three
+12,A+E Group,aegroupinc.net,REMOVE,"Engineering / consulting firm, not a contractor",ENGINEERING,no,"A&E Group, civil and commercial engineering firm, Wilkes-Barre PA"
+13,Supreme Service Today,supremeservicetoday.com,KEEP,Plumbing/HVAC code + description,NOT A CONTRACTOR,unclear,Bot-verification loader only
+14,Thermo Manufacturing,thermopan.com,REMOVE,Supplier / distributor / manufacturer (name),SUPPLIER,yes,"Thermo Manufacturing, HVAC duct products manufacturer"
+15,Air Performance Service of Central Texas,aps-centraltx.com,KEEP,"Name suggests HVAC/plumbing, confirmed by code or description",UNREACHABLE,unclear,HTTP 403
+16,Design Aire Heating & Cooling,designaire.net,REVIEW,Plumbing/HVAC word in name but also engineering,HVAC,yes,"St. Louis residential and commercial HVAC contractor, Trane dealer"
+17,Sierra Heating and Cooling,sierraheatingcooling.net,KEEP,Name states plumbing/HVAC,HVAC,yes,Houston residential and commercial AC/heating contractor
+18,Alabama Climate Control,alabamaclimatecontrol.com,KEEP,"Name suggests HVAC/plumbing, confirmed by code or description",HVAC,yes,"Huntsville AL HVAC repair, installation, ductwork"
+19,See Water,seewaterinc.com,REMOVE,"Supplier / manufacturer (industry code, no service evidence)",SUPPLIER,no,"Control panel and alarm manufacturer for pump stations, Riverside CA"
+20,T-Top Electric,ttopelectric.com,REMOVE,"Only a stray trade keyword; no code, name or description support",OTHER TRADE,no,Bradenton FL electrical contractor
+21,Agassiz Mechanical,agassizmechanical.com,KEEP,"Mechanical contractor, confirmed by code or description",UNREACHABLE,unclear,HTTP 503 twice
+22,Das Holdings,appliancerepairoldbridge.com,REVIEW,"Plumbing/HVAC code + description, but name suggests other",UNREACHABLE,unclear,HTTP 503 twice
+23,Ross Company,rosscompanyinc.com,REVIEW,"Trade in description only, no plumbing/HVAC industry code",HVAC,yes,"Commercial refrigeration and HVAC service, Haverhill MA"
+24,Mock & Company DBA SerClean,serclean.com,REMOVE,"Only a stray trade keyword; no code, name or description support",OTHER TRADE,no,"Restoration (water, fire, mold, storm), Southeast US"
+25,Midwest Smart Water Solutions,midwestsmartwatersolutions.com,REVIEW,"Plumbing/HVAC code only, no text confirms it",UNREACHABLE,unclear,HTTP 202 empty body
+26,Alltek Energy,alltekenergy.com,REVIEW,"Plumbing/HVAC code + description, but name suggests fuel",MECHANICAL,yes,"Commercial HVAC, plumbing, refrigeration contractor, Upstate NY"
+27,EverDry Waterproofing Illinois,everdryillinois.com,REMOVE,Different trade: roofing/waterproof,UNREACHABLE,unclear,DNS lookup failed
+28,Advanced Cooling,acs-advancedcooling.com,KEEP,Name states plumbing/HVAC,HVAC,yes,Clearwater FL HVAC company
+29,Bear Mountain Mechanical Services,bearmountainmechanicalservices.com,REMOVE,Supplier / manufacturer (description),HVAC,yes,"Commercial HVAC service and commissioning, Lehigh Valley PA"
+30,Ductpros HVAC Services,ductproshvac.com,KEEP,Name states plumbing/HVAC,HVAC,yes,Somerset KY HVAC contractor
+31,Mission Mechanical,mission-mechanical.com,KEEP,"Mechanical contractor, confirmed by code or description",MECHANICAL,yes,"HVAC and plumbing mechanical contractor, ND and MN"
+32,PPMI Construction Company,ppmiconstruction.com,REMOVE,"Plumbing/HVAC code only, no text confirms it (name suggests gen_const)",UNREACHABLE,unclear,DNS lookup failed
+33,Bens Heating & AC,bensheating.com,KEEP,Name states plumbing/HVAC,HVAC,yes,Oregon City OR family HVAC company
+34,Meares Plumbing and Electrical,mearesplumbing.com,KEEP,Name states plumbing/HVAC,PLUMBER,unclear,"Plumbing and electrical contractor, Spring Hill FL"
+35,D & M Refrigeration,dmrefrigeration.com,KEEP,Name states plumbing/HVAC,OTHER TRADE,no,"Commercial food-service refrigeration repair and equipment sales, Buffalo NY"
+36,Bay Mechanical and Electrical,baymec.com,KEEP,"Mechanical contractor, confirmed by code or description",MECHANICAL,yes,"Commercial/industrial mechanical and electrical contractor; HVAC, plumbing, fire protection"
+37,Rangeline Group,rangeline.com,REMOVE,"Engineering / consulting firm, not a contractor",OTHER TRADE,no,Water utility pipeline tapping contractor
+38,Gary's Electric & HVAC Service,garyselectricalserviceinc.com,KEEP,Name states plumbing/HVAC,HVAC,yes,"Electrical and HVAC contractor plus geothermal, NC"
+39,MLS Design,mlsdt.com,REMOVE,"Engineering / consulting firm, not a contractor",UNREACHABLE,unclear,HTTP 503
+40,Brown Sprinkler,brownsprinkler.com,REMOVE,"Plumbing/HVAC code only, no text confirms it (name suggests landscape)",UNREACHABLE,unclear,Bot-check loader
+41,616GC,616pm.com,REMOVE,"Only a stray trade keyword; no code, name or description support",UNREACHABLE,unclear,301 to willscot.com
+42,StayDry Waterproofing,staydrywaterproofing.com,REMOVE,"Only a stray trade keyword; no code, name or description support",OTHER TRADE,no,Michigan basement waterproofing and foundation repair
+43,Thermodyne CCCS,thermodyne-inc.com,REVIEW,"Trade in description only, no plumbing/HVAC industry code",UNREACHABLE,unclear,HTTP 202 empty body
+44,Roland Black Services,rolandblack.com,KEEP,Plumbing/HVAC code + description,PLUMBING+HVAC,yes,"Heating, cooling, plumbing and generator contractor, Charlotte NC"
+45,Barrett Airworks Service,coolelpaso.com,REMOVE,No plumbing/HVAC signal anywhere,PLUMBING+HVAC,yes,"Heating, cooling, plumbing and electrical contractor, El Paso TX"
+46,Bull-Tech Services,btserv.net,REVIEW,"Trade in description only, no plumbing/HVAC industry code",UNREACHABLE,unclear,DNS lookup failed
+47,Gardner Construction,gardnerconstructioninc.com,REMOVE,"Only a stray trade keyword; no code, name or description support",OTHER TRADE,no,"Concrete, foundation repair and waterproofing, Twin Cities MN"
+48,DBI Engineering P.C,dbieng.com,REMOVE,"Engineering / consulting firm, not a contractor",ENGINEERING,unclear,DBI Engineering; homepage frames paysonsheetmetal.com engineering page
+49,D&M Coatings,dmcoatingsinc.com,REMOVE,"Only a stray trade keyword; no code, name or description support",OTHER TRADE,no,"Pipe coating applicator, Ocala FL (also stocks ductile iron fittings)"
+50,Wright Brothers Contracting Services,wrightbrotherscs.com,REVIEW,"Plumbing/HVAC code + description, but name suggests gen_const",OTHER TRADE,unclear,Homepage shows only a company name; services page empty
