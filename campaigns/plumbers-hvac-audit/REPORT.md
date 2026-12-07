@@ -96,6 +96,38 @@ were then tuned on these same 50 sites, so the post-fix figure is not an
 honest estimate and should not be quoted. A fresh holdout sample would be needed
 to measure it.
 
+## Second pass: reading the websites of the 1,590 Review companies
+
+The first pass could not call 1,590 companies from name, codes and text alone.
+For these I fetched each company's own homepage (one request per site, honest
+user-agent, TLS verified, nothing circumvented) and classified what the page says
+it does: title, description, headings, navigation and body text, weighted in that
+order, plus a service-versus-product check so manufacturers, retailers, schools,
+coaches and well drillers are not mistaken for contractors.
+
+| Result | Companies | What it means |
+|---|---|---|
+| KEEP | 718 | Plumbing or HVAC is the main trade (629 sites), or a multi-trade contractor that also does electrical, general construction, facilities or fuel-plus-HVAC (89 sites) |
+| REMOVE | 352 | Not a trade business (retail, manufacturer, school, cleaning, event, parked domains) or only a passing mention |
+| ADJACENT | 106 | Plumbing/HVAC is listed beside a different main trade (duct cleaning, roofing, appliance repair, supplier). Not kept, not removed: your call |
+| UNRESOLVED | 414 | Site unreadable (dead domain, script-only page, 403 bot block). I did not guess |
+
+Combined with the first pass: **FINAL KEEP 15,498** (14,780 + 718) and
+**FINAL REMOVED 1,282** (930 + 352). 106 adjacent and 414 unresolved sit outside both.
+
+**Accuracy.** I read 48 sites blind (verdicts hidden), tuned the classifier on the
+misses, then drew a fresh sample of 44 sites the rules had never seen. On the 41 where I could
+judge the answer, the final mapping agreed with my own reading on 37 (90%). With
+only 41 sites the margin is roughly plus or minus 9 points. The one confident
+error in the keep bucket was a coatings supplier for HVAC contractors; one training school
+and one renovation firm were the other misses. The ALSO OFFERS bucket is the weak
+spot, which is why only the multi-trade subset is kept automatically.
+
+Unreadable sites (27% of the Review list) are the real gap. They need a different
+route (Google Maps / business listing lookup or a manual check), not a looser rule.
+
+Scripts: `review/scripts/` (`fetch.py`, `retry.py`, `classify_page.py`, `build_resolved.py`).
+
 ## Known limits
 
 - Only 50 of 17,300 websites were read. The rest rest on name, codes and text.
