@@ -2,7 +2,7 @@ import sys,os,ssl,json,re,time,urllib.request,urllib.error,socket
 from html.parser import HTMLParser
 from concurrent.futures import ThreadPoolExecutor,as_completed
 SP='.'
-OUT=SP+'/rev/fetch.jsonl'
+OUT=os.environ.get('FETCH_OUT',SP+'/rev/fetch.jsonl')
 UA='list-audit/1.0 (checking what a business does; one request per site)'
 cafile='/root/.ccr/ca-bundle.crt'
 ctx=ssl.create_default_context(cafile=cafile) if os.path.exists(cafile) else ssl.create_default_context()

@@ -128,6 +128,36 @@ route (Google Maps / business listing lookup or a manual check), not a looser ru
 
 Scripts: `review/scripts/` (`fetch.py`, `retry.py`, `classify_page.py`, `build_resolved.py`).
 
+## Third pass: reading the website of every company on the "new" list
+
+After de-duplicating FINAL KEEP against the Drive sheets and Instantly, 13,266
+rows (13,259 domains) were left to enrich. Every domain was fetched
+(`full-check/`, same fetcher and classifier as the second pass, plus a new
+water-treatment category after Culligan of Charlotte slipped through).
+
+| Result | Rows | Meaning |
+|---|---|---|
+| VERIFIED | 9,512 | Website says plumbing/HVAC is the main trade, or a multi-trade contractor |
+| UNVERIFIED | 3,374 | Site dead, blocked, blank or a placeholder. Kept on first-pass evidence, not confirmed |
+| ADJACENT | 278 | Refrigeration, kitchen equipment, duct cleaning, fire protection, sheet metal, controls, industrial piping, electrical-first |
+| REMOVE | 102 | Not a trade business: water treatment, suppliers/manufacturers/reps, schools, expired or spam domains, appliance repair |
+
+**What went wrong first, and the fix.** The classifier labelled 749 sites "not a
+trade". Reading them showed most were real HVAC or plumbing companies with thin
+sites (placeholder, suspended, blank or minimal pages) where it simply found no
+words, and its product-seller rule had flagged real contractors (for example a
+plumber whose site had a "Pay my bill" button). Only sites with positive evidence of a different
+business now count as removals, and all 116 ambiguous ones were read by hand.
+Thin pages are UNVERIFIED, not removed.
+
+**Accuracy.** A random 60 of the 9,481 classifier-confirmed sites were read: 57 were
+clearly plumbing/HVAC, 2 were borderline (septic/sewer, cooling towers) and 1
+was an electrical-first contractor. That is roughly 95% (wide margin with n=60).
+Applying the same thin-page rule to the 352 Review-pass removals moves 191 to
+inconclusive; the ones inspected looked non-trade.
+
+Scripts: `full-check/` (`decide.py`, `build_final.py`, `retry_full.py`).
+
 ## Known limits
 
 - Only 50 of 17,300 websites were read. The rest rest on name, codes and text.

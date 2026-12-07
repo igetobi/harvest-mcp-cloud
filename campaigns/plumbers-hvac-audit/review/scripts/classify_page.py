@@ -22,6 +22,7 @@ OTHER={
  'well drilling':[r'well drilling',r'water well',r'drilling'],
  'food-service equipment':[r'food ?service equipment',r'restaurant equipment',r'commercial kitchen',r'kitchen equipment',r'cooking equipment',r'ice machine'],
  'pool':[r'\bpool\b',r'\bspa\b'],
+ 'water treatment':[r'water soften',r'water treatment',r'water filtration',r'reverse osmosis',r'water conditioning',r'water purif',r'bottled water',r'salt delivery',r'free water test',r'culligan',r'kinetico',r'rainsoft',r'ecowater',r'water coolers?'],
  'appliance repair':[r'appliance repair'],
  'handyman':[r'handyman'],
  'auto repair':[r'auto repair',r'automotive',r'oil change',r'\btires?\b',r'\bbrakes?\b',r'transmission',r'\bvehicles?\b',r'car care'],
@@ -77,7 +78,7 @@ def classify_page(rec):
     info['service_signals']=svc_n; info['product_signals']=prod_n
     if prod_n>=3 and prod_n>=0.5*svc_n:
         return 'NOT TRADE','Sells products rather than providing plumbing/HVAC service (product signals %d vs service %d)'%(prod_n,svc_n),info
-    HARD=('supplier/manufacturer','engineering/consulting','auto repair','school/training','retail/e-commerce','food-service equipment','manufacturer cues','coaching/marketing for contractors','well drilling')
+    HARD=('supplier/manufacturer','engineering/consulting','auto repair','school/training','retail/e-commerce','food-service equipment','manufacturer cues','coaching/marketing for contractors','well drilling','water treatment')
     if topk in HARD and os_>=ts*0.8 and not ttop:
         return 'NOT TRADE','Appears to be a %s'%topk,info
     if topk in HARD and os_>=ts*1.0:
