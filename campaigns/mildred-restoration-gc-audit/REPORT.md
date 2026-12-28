@@ -43,3 +43,21 @@ Goal: check that each company actually does what its list says.
 * Heavy civil general contractors (roads, bridges, water plants) count as GCs.
 
 Lead data is not committed.
+
+## Second pass: the unverified rows
+
+Companies with no website were dropped: 525 restoration rows, 0 GC rows. The 1,758 unverified companies
+that do have a domain were re-opened in a headless browser, trying https, www and http variants.
+Three reviewers then read the pages that loaded but didn't clearly match.
+Sites that still refused (403, bot checks, rate limits, proxy or 5xx errors) were sorted
+by response. A slow retry recovered 0 of 21, and a different fetch route recovered 4 of 10, so they were not
+retried further.
+
+| | Restoration (543) | GC (1,215) |
+|---|---|---|
+| Now verified | 141 | 564 |
+| Live site that blocks automated checks (kept, flagged) | 261 | 413 |
+| Dead, parked, 404 or unclear (dropped) | 120 | 201 |
+| Wrong industry (dropped) | 21 | 37 |
+
+Combined lists: restoration 3,049 (2,788 verified + 261 flagged), GC 6,328 (5,915 + 413).
